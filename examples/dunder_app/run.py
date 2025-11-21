@@ -1,5 +1,5 @@
 from pathlib import Path
-from autocli import create_command_parser
+from argparts import create_command_parser
 import commands
 
 SCRIPT_NAME = Path(__file__).stem

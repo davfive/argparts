@@ -23,7 +23,7 @@ def create_command_parser(
     3. Both mixed (e.g., 'user/db__connect.py' becomes 'user db connect').
 
     Args:
-        package_module: The package object (e.g., importlib.import_module('autocli.commands')).
+        package_module: The package object (e.g., importlib.import_module('argparts.commands')).
         *args, **kwargs: Passed directly to argparse.ArgumentParser.
 
     Returns:
@@ -83,7 +83,7 @@ def create_command_parser(
             module = importlib.import_module(import_name)
 
             # Enforce required functions
-            if not hasattr(module, "autocli_setup_parser") or not hasattr(
+            if not hasattr(module, "argparts_setup_parser") or not hasattr(
                 module, "run_command"
             ):
                 print(
@@ -113,7 +113,7 @@ def create_command_parser(
 
             # The command module must call final_target.add_parser() and attach
             # the run_command function as a default.
-            module.autocli_setup_parser(final_target, parts[-1])
+            module.argparts_setup_parser(final_target, parts[-1])
 
         except Exception as e:
             print(f"Error processing module {import_name}: {e}", file=sys.stderr)

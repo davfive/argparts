@@ -1,9 +1,9 @@
 import argparse
 
-# --- Required Functions for autocli ---
+# --- Required Functions for argparts ---
 
 
-def autocli_setup_parser(subparsers: argparse._SubParsersAction, command_name: str):
+def argparts_setup_parser(subparsers: argparse._SubParsersAction, command_name: str):
     """
     Sets up the argument parser for this command.
     """

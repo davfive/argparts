@@ -1,14 +1,14 @@
-# autocli
+# argparts
 
-[![PyPI version](https://badge.fury.io/py/autocli.svg)](https://badge.fury.io/py/autocli)
-[![Python Support](https://img.shields.io/pypi/pyversions/autocli.svg)](https://pypi.org/project/autocli/)
+[![PyPI version](https://badge.fury.io/py/argparts.svg)](https://badge.fury.io/py/argparts)
+[![Python Support](https://img.shields.io/pypi/pyversions/argparts.svg)](https://pypi.org/project/argparts/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A dynamic argparse command loader for building modular CLIs.
 
-autocli automatically discovers and registers subcommands from your Python modules, eliminating the need for manual argparse subparser registration. Organize your commands using directory hierarchies, double-underscore (`__`) filename separation, or a mix of both.
+argparts automatically discovers and registers subcommands from your Python modules, eliminating the need for manual argparse subparser registration. Organize your commands using directory hierarchies, double-underscore (`__`) filename separation, or a mix of both.
 
-## Why autocli?
+## Why argparts?
 
 If you're building a CLI with multiple subcommands, you've probably written code like this dozens of times:
 
@@ -20,14 +20,14 @@ add_parser = user_subparsers.add_parser('add')
 # ... and so on
 ```
 
-autocli eliminates this boilerplate. Drop your command files into a directory structure, and they're automatically registered. Each command needs just two functions: one to configure its arguments, and one to execute.
+argparts eliminates this boilerplate. Drop your command files into a directory structure, and they're automatically registered. Each command needs just two functions: one to configure its arguments, and one to execute.
 
 ## Installation
 
-Install autocli using pip:
+Install argparts using pip:
 
 ```bash
-pip install autocli
+pip install argparts
 ```
 
 ## Quick Start
@@ -69,7 +69,7 @@ Each command file needs two functions:
 # commands/user__add.py
 import argparse
 
-def autocli_setup_parser(subparsers, command_name):
+def argparts_setup_parser(subparsers, command_name):
     """Sets up the argument parser for this command."""
     parser = subparsers.add_parser(
         command_name,
@@ -92,7 +92,7 @@ def run_command(args):
 
 ```python
 # run.py
-from autocli import create_command_parser
+from argparts import create_command_parser
 import commands
 
 def main():

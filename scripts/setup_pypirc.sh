@@ -6,7 +6,7 @@
 
 REPO_OWNER="davfive" # The GitHub user/organization that owns the repository (crucial for the index URL structure)
 DEFAULT_PYPIRC="$HOME/.pypirc"
-PROJECT_PYPIRC="$HOME/.pypirc.autocli.rc"
+PROJECT_PYPIRC="$HOME/.pypirc.argparts.rc"
 
 # Determine the target file path
 if [ -f "$DEFAULT_PYPIRC" ]; then
@@ -92,7 +92,7 @@ else
 fi
 echo ""
 echo "You can now install the package using:"
-echo "pip install autocli --index-url https://pypi.pkg.github.com/$REPO_OWNER/simple/"
+echo "pip install argparts --index-url https://pypi.pkg.github.com/$REPO_OWNER/simple/"
 echo "-------------------------------------------------"
 
 # Ensure the script is executable

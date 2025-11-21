@@ -1,10 +1,10 @@
 import argparse
 import sys
 
-# --- Required Functions for autocli ---
+# --- Required Functions for argparts ---
 
 
-def autocli_setup_parser(subparsers: argparse._SubParsersAction, command_name: str):
+def argparts_setup_parser(subparsers: argparse._SubParsersAction, command_name: str):
     """
     Sets up the argument parser for the specific command (user add).
 
@@ -56,5 +56,5 @@ def run_command(args: argparse.Namespace):
 # Note: In a real app, you would have a main script that uses create_command_parser.
 # This section is just for demonstrating the file's content.
 if __name__ == "__main__":
-    # This is not how autocli runs it, but shows what func=run_command does.
-    print("This module is designed to be run via the main autocli parser.")
+    # This is not how argparts runs it, but shows what func=run_command does.
+    print("This module is designed to be run via the main argparts parser.")

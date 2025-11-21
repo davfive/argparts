@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0.0", "setuptools-scm[toml]>=6.2"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "autocli"
+name = "argparts"
 description = "A dynamic argparse command loader for modular CLIs using __ separation."
 readme = "README.md"
 requires-python = ">=3.8"
@@ -16,7 +16,7 @@ keywords = [
     "argparse",
     "subcommands",
     "dynamic",
-    "autocli"
+    "argparts"
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -42,9 +42,9 @@ testing = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/davfive/autocli"
-Repository = "https://github.com/davfive/autocli"
-Issues = "https://github.com/davfive/autocli/issues"
+Homepage = "https://github.com/davfive/argparts"
+Repository = "https://github.com/davfive/argparts"
+Issues = "https://github.com/davfive/argparts/issues"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
@@ -53,10 +53,10 @@ package-dir = {"" = "src"}
 where = ["src"]
 
 [tool.setuptools_scm]
-write_to = "src/autocli/_version.py"
+write_to = "src/argparts/_version.py"
 
 [tool.pytest.ini_options]
 python_files = "test_*.py"
 testpaths = ["tests"]
 xfail_strict = true
-addopts = "--cov=autocli --cov-report=term-missing --strict-markers"
+addopts = "--cov=argparts --cov-report=term-missing --strict-markers"

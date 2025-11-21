@@ -7,7 +7,7 @@ After deploying to TestPyPI, validate the package before approving production de
 Install from TestPyPI:
 
 ```bash
-pip install autocli --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/
+pip install argparts --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/
 ```
 
 The `--extra-index-url` allows pip to find dependencies from the main PyPI index.
@@ -17,13 +17,13 @@ The `--extra-index-url` allows pip to find dependencies from the main PyPI index
 Check the installed version:
 
 ```bash
-pip show autocli
+pip show argparts
 ```
 
-Test that autocli can be imported:
+Test that argparts can be imported:
 
 ```bash
-python -c "from autocli import create_command_parser; print('OK')"
+python -c "from argparts import create_command_parser; print('OK')"
 ```
 
 Try running one of the example applications:
